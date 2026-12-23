@@ -1,0 +1,30 @@
+{
+  "name": "dheeraj-tale-that-escaped",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dheeraj Kumar — The Tale That Escaped Its Book (Stage 4 Continuous Opening Prototype)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.0.0",
+    "framer-motion": "^12.0.0",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.483.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.174.0",
+    "typescript": "^5.7.0"
+  }
+}
